@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/network-controll.dir/src/Controller/LedController.cpp.o CMakeFiles/network-controll.dir/src/Coordinator/AppCoordinator.cpp.o CMakeFiles/network-controll.dir/src/Services/HttpServer.cpp.o CMakeFiles/network-controll.dir/src/Utils/Log.cpp.o CMakeFiles/network-controll.dir/src/main.cpp.o -o network-controll 
