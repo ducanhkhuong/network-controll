@@ -1,0 +1,3 @@
+/home/anhkd/Project/new/network-controll/build/CMakeFiles/network-controll.dir
+/home/anhkd/Project/new/network-controll/build/CMakeFiles/edit_cache.dir
+/home/anhkd/Project/new/network-controll/build/CMakeFiles/rebuild_cache.dir
